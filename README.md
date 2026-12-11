@@ -1,467 +1,351 @@
-OUR GOAL
+ <div align="center">
 
-Make Basilan a destination worth discovering.
-Our goal is to develop TAGUIMA into a reliable and engaging digital tourism platform that showcases Basilan's destinations, natural attractions, cultural heritage, local experiences, and communities. We aim to make discovering and exploring Basilan easier for visitors while helping promote its local identity and tourism opportunities.
+<a href="https://taguima.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Archivo&weight=900&size=34&duration=2800&pause=1000&color=0A56D4&center=true&vCenter=true&width=760&height=70&lines=TAGUIMA+%E2%80%94+Discover+Basilan;Experience+the+Beauty+of+Basilan;Discover+Places.+Experience+Stories." alt="TAGUIMA Animated Header" />
+</a>
 
-OUR MISSION
+### Discover Basilan. Experience its stories.
 
-Connect people to the beauty, culture, and stories of Basilan.
-TAGUIMA is committed to providing an accessible digital platform where visitors can discover destinations, learn about local traditions, explore meaningful experiences, and connect with the communities of Basilan. Through technology and authentic storytelling, we aim to preserve cultural appreciation and encourage responsible tourism.
+**An interactive tourism, travel planning, and cultural heritage platform for Basilan, Philippines.**
 
+[Visit TAGUIMA](https://taguima.vercel.app) · [Explore Destinations](https://taguima.vercel.app/#destinations) · [Plan Your Trip](https://taguima.vercel.app/plan)
 
-# **Common features of tourism websites vs. what can make TAGUIMA unique**
+![Next.js](https://img.shields.io/badge/Next.js-16-0B2B5B?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-19-0A56D4?style=for-the-badge&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![MapLibre](https://img.shields.io/badge/MapLibre-Interactive_Maps-0F766E?style=for-the-badge&logo=openstreetmap&logoColor=white)
 
-I would approach this from a product-development perspective: first understand what visitors already expect from a modern tourism platform, then identify what other platforms do not emphasize enough and build TAGUIMA around those opportunities.
+</div>
 
-I also looked at the current Baguio VISITA because you previously mentioned it as an inspiration.
+---
 
-My biggest takeaway:
+## About TAGUIMA
 
-**Don't compete by having more features. Compete by making the travel experience more useful and making Basilan's identity impossible to confuse with another destination.**
+**TAGUIMA** is a digital tourism and cultural discovery platform dedicated to showcasing the destinations, natural attractions, local experiences, people, and cultural heritage of Basilan, Philippines.
 
-## **1. The most common features of travel and tourism websites**
+The platform helps visitors discover places, organize personalized travel itineraries, explore geographical locations, and learn about local traditions through interactive digital experiences.
 
-These are the standard functionalities visitors expect.
+From the beautiful coastlines of Malamawi Island to the traditional artistry of Yakan Tennun weaving, TAGUIMA brings travel discovery and cultural storytelling together in one platform.
 
-| No. | Common feature          | What it does                                         |
-| --- | ----------------------- | ---------------------------------------------------- |
-| 1   | Destination directory   | Displays tourist attractions and places.             |
-| 2   | Search and filters      | Helps visitors find places by category and interest. |
-| 3   | Interactive map         | Shows locations and directions.                      |
-| 4   | Trip planner            | Helps visitors create itineraries.                   |
-| 5   | Accommodation directory | Lists hotels, resorts, and other stays.              |
-| 6   | Restaurant directory    | Helps visitors discover food establishments.         |
-| 7   | Events calendar         | Displays festivals and upcoming activities.          |
-| 8   | Travel guide            | Provides transportation and visitor information.     |
-| 9   | Reviews and ratings     | Shows visitor experiences and feedback.              |
-| 10  | User accounts           | Allows visitors to save favorites and travel plans.  |
-| 11  | Travel advisories       | Publishes important announcements and updates.       |
-| 12  | Content management      | Allows administrators to update tourism information. |
+### Our Mission
 
-These are not arbitrary suggestions. A study of 262 destination websites identified common practices involving navigation, search, maps, events, weather information, social media, and hotel services.&#x20;
+To connect people with the beauty, culture, and stories of Basilan through accessible technology, meaningful travel experiences, and digital cultural preservation.
 
-[image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
+### Our Goal
 
-ScienceDirect+1
+To make Basilan easier to discover and explore while promoting its tourism opportunities, cultural heritage, and local communities.
 
+---
 
+## Features and Functionalities
 
-Another useful example is VISITA Baguio, which currently brings together attractions, accommodations, establishments, tours, advisories, events, and a personalized trip planner.&#x20;
+### 1. Interactive Basilan Map
 
-[image](https://www.google.com/s2/favicons?domain=https://visita.baguio.gov.ph\&sz=32)
+Explore Basilan through an interactive geographical map powered by MapLibre GL.
 
-Baguio VISITA+1
+- Interactive destination markers.
+- Numbered travel route markers.
+- Destination information and map previews.
+- Day-based itinerary map switching.
+- Animated route and boat-crossing visualizations.
+- Multiple map styles, including terrain, minimal, and dark.
+- Automatic map camera positioning based on selected destinations.
 
+### 2. AI-Powered Basilan Trip Studio
 
+A guided trip-planning experience that helps visitors create personalized itineraries.
 
-## **2. What existing tourism platforms already do**
+**Three-step planning process:**
 
-Here are three useful references to study.
+1. **Where and Who**
+   - Starting location.
+   - Number of travelers.
+   - Trip duration.
 
-[DOT pushes for ‘smart tourism’ in the country — Getaway.PH](https://images.openai.com/static-rsc-4/X3tggp7yrbaAMEQ_cTYQaloci4A_nK2mn47AEWwMQXbyZ0I619WNTZKq8AawU5ebPU7D_I9LgIEBFPIFTqI6dW8foFbinIduOB658UFgKBsCT9z7nLqqeg7N17nzExHlriPRxk7wZ9k25zWliyW1YpZ80Y6BJQFrG0DvNBJOH4g?purpose=inline)
+2. **Budget and Dietary Preferences**
+   - Estimated travel budget in Philippine pesos.
+   - Food allergies and dietary preferences.
+   - Meal-related considerations.
 
-**1. VISITA Baguio**
+3. **Travel Style and Preferences**
+   - Preferred destinations and activities.
+   - Travel pace.
+   - Optional travel guide inquiry.
+   - Additional travel preferences.
 
-Official tourism portal with destination discovery, registered establishments, local advisories, events, and personalized itineraries.
+**Generated itinerary includes:**
 
-Best inspiration: Trip planning and verified local listings.
-
-[Visit official website](https://visita.baguio.gov.ph/?utm_source=chatgpt.com)[Explore trip planner](https://visita.baguio.gov.ph/itinerary?utm_source=chatgpt.com)
-
-[ICYMI: This underrated website is the answer to your Philippine revenge travel needs | Philstar.com](https://images.openai.com/static-rsc-4/OcD2Se9troGW_3puTIcZLEzyPN6zDMf4on1sw7GZB_IFjTW9n4p9CdnK01MmLPX8WZAQQhhTCRfqcI-2SAMMI3qShOstKW3f6D8tMnrkYr0ubaZO9ian7GpyxaAxg5fXX_XIQHsK-zXeJHH_8WRyFZv_xj-FWZpfShbJkXQx8Us?purpose=inline)
-
-**2. Philippines Department of Tourism**
-
-National tourism information, destination promotion, travel information, and tourism campaigns.
-
-Best inspiration: Destination storytelling and national tourism identity.
-
-[Visit Philippines Travel](https://philippines.travel/?utm_source=chatgpt.com)
-
-[Browse Android’s Latest Features](https://images.openai.com/static-rsc-4/tXv1r8UkXBeTrwR3nsMggg4KayjNXauOWsVbw_JlRaEnFYx5TRBM93UFJ_lgWFTZfr7qJ4jvYmWnYHiC_qEd-dHG3svuy8XUqIbHHgbKFO0QtOeDaMd_J6uQbyb9INnegtKyS-hLoryVJsqmZjCluIvi1BSRs1GczMhYBOANnqc?purpose=inline)
-
-**3. Google Maps**
-
-Place discovery, directions, location information, reviews, and saved places.
-
-Best inspiration: Location discovery and map usability.
-
-[Visit Google Maps](https://maps.google.com/?utm_source=chatgpt.com)
-
-We should study these platforms for functionality and usability, not copy their visual identity.
-
-# **3. What can make TAGUIMA different?**
-
-This is where I want us to think beyond ordinary tourism directories.
-
-TAGUIMA is about Basilan, so we have an opportunity to combine travel planning, cultural preservation, local community participation, and digital storytelling.
-
-These are my strongest recommendations.
-
-## **01. Smart Basilan Trip Planner**
-
-Signature feature
-
-[How to Build a Multi Island Fiji Vacation ItineraryDownunder Journeys](https://images.openai.com/static-rsc-4/MIt-35Z4W2G9fD_nWRi6KwCxbLJotrTFr0-YPg2iYqT-4R0uc04punFUVSrBDKStGrMZE27OxjsWu3oYBuGzpABX6x2X8PKr-2rn_EqtcTQoW40kfGn4Ah1DyDMP8Sc9egcB9SxWjIE_MPL7xRc-FPypNVMTFE8c4wrNesMpioU?purpose=inline)
-
-[downunderjourneys.com](https://www.downunderjourneys.com/post/how-to-build-a-multi-island-fiji-vacation-itinerary?utm_source=chatgpt.com)
-
-Instead of a basic itinerary form, create a personalized trip-planning experience.
-
-**What makes it different:**
-
-- Choose travel interests, budget range, and trip duration.
-- Recommend destinations based on selected interests.
-- Build a day-by-day itinerary.
-- Include cultural experiences, not just tourist attractions.
-- Organize destinations geographically.
-- Suggest available local establishments.
-- Calculate estimated trip expenses.
-- Allow visitors to share their itinerary.
-
-**My idea:** Introduce a feature called *My Basilan Journey*. Every visitor gets a personalized travel plan they can save and revisit.
-
-## **02. Kisah QR: Experience the Story Behind Every Place**
-
-Cultural signature
-
-[In the Presence of National Living Treasure Apuh Ambalang Ausalin | Basilan - Nomadic Experiences](https://images.openai.com/static-rsc-4/HvP4PB_MFq9A740CB6nHiquhfuI0KiUQtTrKE_V6QisoQHYEMqE7pZKkzG1NV59-DkudDqjcppARzR15SA5wpFkVRTiUFXLbEjI-F93yaG2jGJmPAMp7rsAWUEVC5A-KvaEC6zB5XGZ0_dANvgUtjAybTGpr78YgbuWvBA1OV-4?purpose=inline)
-
-[nomadicexperiences.com](https://www.nomadicexperiences.com/2021/09/in-presence-of-national-living-treasure.html?utm_source=chatgpt.com)
-
-This could become TAGUIMA's most recognizable feature.
-
-Imagine a visitor exploring a cultural location and finding a TAGUIMA QR code.
-
-They scan it and discover:
-
-- The history behind the place or tradition.
-- Cultural photographs and videos.
-- Audio storytelling from local community members.
-- Traditional practices and their significance.
-- Related cultural destinations.
-- Other stories worth exploring.
-
-We should also allow visitors to browse Kisah without physically scanning a QR code.
-
-**What makes it different:** The QR code becomes an entrance to a cultural experience, rather than merely opening a webpage.
-
-## **03. Cultural Trail Explorer**
-
-Strong differentiator
-
-[Home | Ambalang Ausalin](https://images.openai.com/static-rsc-4/-BoTWFRV_aTWUV-ZEYCK2KVccbTgjdMLd5YZGEt8EFAwHXj0rPr2-4E9G2VrHlKd7Ncxo5OgjBN6lpWD7B9NANT7lpJjMsZytmnTh-gqvqP08yqmYOxthS2Xf5pLmfFBeSgBkVr6PgNAbRUPrvJ2fjFbnCKp_8rqftD5kYdE_HY?purpose=inline)
-
-[abaquinbianca.wixsite.com](https://abaquinbianca.wixsite.com/ambalangausalin?utm_source=chatgpt.com)
-
-This is something I particularly recommend.
-
-Instead of showing only individual tourist attractions, create curated cultural journeys.
-
-For example:
-
-- Yakan Heritage Trail.
-- Tennun Weaving Discovery.
-- Local Food Discovery.
-- Coastal Community Experience.
-- Nature and Island Exploration.
-
-Each trail can contain:
-
-1. Featured locations.
-2. Cultural stories.
-3. Recommended activities.
-4. Estimated duration.
-5. Map locations.
-6. Visitor guidelines.
-
-The important thing is that the trails should be reviewed with knowledgeable local communities. We should not invent cultural meanings or traditions.
-
-## **04. Basilan Travel Companion**
-
-Advanced functionality
-
-[Traveller woman with colorful swimming suit use mobile take photo of  view  at top of mountain and speed boat in sea,Summer vacation traveling](https://images.openai.com/static-rsc-4/LoIVB8H-IAqPPucL4j5_IHOEmIoTePIkxGoBb_gxv7y1rAPC7Spa5tUoI793vgPGfwBvb0HgSPK7vFL-QiM_vB9JpFYwtPK8z81O6v53y24j_nfKMV2ojfYIphWgG-kdsCJgswOGK3VzoKAa2WGXIZRWgik141t2N3kwnTubIiQAr7rSJK2Z0wK_XG7M6fAT?purpose=inline)
-
-A centralized travel assistance feature that helps visitors before and during their trip.
-
-It could include:
-
+- Day-by-day activities.
+- Destination recommendations.
+- Estimated distances.
+- Suggested transportation modes.
+- Available fare and accommodation references.
 - Travel reminders.
-- Transportation and port information.
-- Emergency contacts.
-- Travel advisories.
-- Weather information through a reliable weather service.
-- Destination accessibility information.
-- Frequently asked questions.
-- Useful local contacts.
+- Smart packing checklist.
 
-A particularly valuable feature would be a **Trip Readiness Checklist**.
+Additional capabilities:
+- Shareable itinerary links.
+- QR code generation.
+- Printable travel plans.
+- Built-in planner fallback when AI generation is unavailable.
 
-For example:
+Gemini integration is optional and requires a configured API key.
 
-- Review transportation information.
-- Check travel advisories.
-- Save your itinerary.
-- Review your accommodations.
-- Save important contact information.
+### 3. Weather Information and Travel Advisories
 
-This makes TAGUIMA useful beyond simply browsing photographs.
+Weather information powered by Open-Meteo.
 
-## **05. Offline Kisah**
+- Weather forecasts.
+- Temperature information.
+- Rain probability.
+- Wind information.
+- Weather and sea-crossing advisory interface.
 
-Recommended innovation
+Weather information is intended for travel awareness and should not replace official maritime or weather safety advisories.
 
-Not every destination has reliable internet connectivity.
+### 4. Destinations and Accommodations
 
-Allow visitors to download selected Kisah stories before traveling.
+Discover tourist attractions and local establishments across Basilan.
 
-They can access:
+- Destination photographs and descriptions.
+- Location information.
+- Accommodation listings.
+- Resort and hotel information.
+- Local establishment details.
+- Travel and visitor information.
 
-- Downloaded cultural articles.
-- Compressed photographs.
-- Audio stories.
-- Saved travel information.
+### 5. Culture and Heritage
 
-The QR scanning process itself may still require connectivity unless the content has already been downloaded.
+Discover the cultural identity and traditions of Basilan.
 
-This is a practical feature, not just a decorative addition.
+**Yakan Tennun Motif Explorer**
+- Explore traditional Tennun patterns.
+- Discover featured textile designs.
+- Learn about cultural craftsmanship and symbolism through reviewed content.
 
-## **06. Community Voices**
+**Kisah Digital Storytelling**
+- Cultural stories and articles.
+- Editorial story reader.
+- Photographs and multimedia.
+- Stories connected to geographical locations.
 
-Community-centered
+**Taste of Basilan**
+- Traditional local dishes.
+- Food and culinary discoveries.
+- Local food-related stories.
 
-[Sama-Bajau Youths Play Crucial Role in Birth Registration | UNICEF Philippines](https://images.openai.com/static-rsc-4/B7qZ2y6fat2iFlh4PkUyuGqtoW4pl3YWAgWiGHQ7YNjZBtbHwGmyAXhq1NAqiOUTZIKYd6VWLNfFhHtERmeQLCtPlQj69ujJX3CDrkguhFlqgae2BSLUPTyjNAOxwk7AZVWwa2_IzlddZAQAIQ44Ob_xhnjzvoR_156jYmukEkk?purpose=inline)
+### 6. Emergency Information Center
 
-[unicef.org](https://www.unicef.org/philippines/stories/sama-bajau-youths-play-crucial-role-birth-registration?utm_source=chatgpt.com)
+A mobile-friendly emergency information page.
 
-I want TAGUIMA to show more than beautiful places.
+- One-tap telephone links.
+- National emergency contact information.
+- Local emergency service directory.
+- Relevant police and disaster-response contacts.
 
-It should also introduce the people behind those places.
+Emergency contact information should be verified with the appropriate authorities and reviewed regularly.
 
-Possible functionalities:
+---
 
-- Community-submitted stories.
-- Local artisan profiles.
-- Local food producer profiles.
-- Community photographs.
-- Local experience listings.
-- Community recommendations.
+## System Architecture
 
-Submissions should be reviewed before publication, and contributors should provide consent for their stories and photographs.
+The application follows a modular Next.js App Router architecture.
 
-## **07. TAGUIMA Cultural Passport**
+```mermaid
+flowchart TD
+    User["Visitor - Desktop / Mobile"]
 
-Future innovation
+    User --> Home["Landing Page"]
+    User --> Planner["AI Trip Studio"]
+    User --> Emergency["Emergency Center"]
 
-[What is Dubai’s Global Village passport? Why visitors…](https://images.openai.com/static-rsc-4/ROoAbfmbBwA4izni4kHpE4aVWy1ixoYmF3FhTwx46BQDuCsAMob-mgKNx28D91Rx8c7piYxEiWTQBSizR8lrnnW8aHgru2KdYdZH-uUgYnFA1QWucdH83mophswzdOtsoYRVyfhTxgXD0W9yYaPeS5tbIrA0rqd37KvE45ISeOM?purpose=inline)
+    Home --> Map["MapLibre Interactive Map"]
+    Home --> Culture["Culture and Kisah"]
+    Home --> Places["Destinations and Accommodations"]
 
-[inkl.com](https://www.inkl.com/news/what-is-dubai-s-global-village-passport-why-visitors-love-collecting-it?utm_source=chatgpt.com)
+    Planner --> API["Trip Planning API"]
+    API --> Weather["Open-Meteo API"]
+    API --> Gemini["Gemini AI Integration"]
+    API --> Fallback["TAGUIMA Smart Planner Fallback"]
 
-This is a feature I think could be memorable.
+    Gemini --> Output["Generated Itinerary"]
+    Fallback --> Output
+    Weather --> Output
 
-Visitors can collect digital cultural stamps when they explore participating destinations and scan designated Kisah QR codes.
+    Output --> Map
+    Output --> Share["Shareable Link and QR Code"]
+```
 
-For example:
+---
 
-- Visited a Tennun Weaving story.
-- Explored a cultural heritage location.
-- Discovered a local food experience.
-- Completed a participating cultural trail.
+## Technology Stack
 
-Visitors can see their progress through their personal cultural passport.
+| Technology | Purpose |
+|---|---|
+| Next.js 16 | Application framework and routing |
+| React 19 | User interface |
+| TypeScript | Type safety |
+| Tailwind CSS 4 | Styling and responsive layouts |
+| Lucide React | Interface icons |
+| Motion | Animations and transitions |
+| MapLibre GL | Interactive maps |
+| Open-Meteo | Weather information |
+| Google Gemini API | AI-powered itinerary generation |
+| QR Code Library | Shareable itinerary QR codes |
+| Sonner | Toast notifications |
 
-It encourages exploration and makes the Kisah experience more interactive.
+---
+
+## Brand Identity
+
+TAGUIMA uses a visual identity inspired by the ocean, warmth, and cultural heritage of Basilan.
+
+| Brand color | Hex | Purpose |
+|---|---|---|
+| Ocean Blue | `#0A56D4` | Primary brand color |
+| Warm Orange | `#FF8A00` | Primary actions and highlights |
+| Deep Navy | `#0B2B5B` | Headings and strong contrast |
+| Heritage Teal | `#0F766E` | Supporting accents |
+| Soft Blue | `#F4F8FF` | Backgrounds and surfaces |
+| White | `#FFFFFF` | Primary interface background |
+
+The design combines clean, modern interfaces with subtle cultural elements inspired by traditional Yakan Tennun weaving.
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+- Google Gemini API key (optional)
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd taguima
+```
+
+Replace `YOUR_REPOSITORY_URL` with your actual GitHub repository URL.
+
+### 2. Install Dependencies
 
-This should be optional, respectful, and designed with participating communities.
+```bash
+npm install
+```
 
-## **08. Verified Local Directory**
+### 3. Configure Environment Variables
 
-Practical differentiator
+Create a `.env.local` file in the project root.
 
-[agoda.com](https://www.agoda.com/city/siquijor-island-ph.html?utm_source=chatgpt.com)
+```env
+GEMINI_API_KEY=your_gemini_api_key_here
+```
 
-Instead of simply listing establishments, provide structured and useful information.
+Gemini integration is optional. The built-in planner fallback can be used when AI generation is unavailable.
 
-Each listing should have:
+Never commit `.env.local` or expose private API keys in client-side code.
 
-- Business name and description.
-- Actual photographs.
-- Location and map.
-- Contact information.
-- Services offered.
-- Operating hours, when verified.
-- Accessibility information.
-- Last verified or updated date.
-- Official website or booking link, if available.
+### 4. Start the Development Server
 
-Allow authorized administrators to verify and update listings.
+```bash
+npm run dev
+```
 
-This helps visitors make better decisions and gives local establishments visibility.
+Open:
 
-# **4. Which features should we prioritize?**
+[http://localhost:3000](http://localhost:3000)
 
-I would not implement all eight innovations immediately.
+### 5. Run Lint and Production Build
 
-Here is my recommended product prioritization.
+```bash
+npm run lint
+npm run build
+```
 
-| Feature                     | Importance | Development |
-| --------------------------- | ---------- | ----------- |
-| Plan a Trip                 | Essential  | Phase 1     |
-| Destination Discovery       | Essential  | Phase 1     |
-| Interactive Basilan Map     | Essential  | Phase 1     |
-| Travel Guide and Advisories | Essential  | Phase 1     |
-| Kisah QR                    | Essential  | Phase 2     |
-| Cultural Trails             | High       | Phase 2     |
-| Community Voices            | High       | Phase 2     |
-| Verified Local Directory    | High       | Phase 2     |
-| Offline Kisah               | High       | Phase 3     |
-| Cultural Passport           | Medium     | Phase 3     |
-| AI Travel Assistant         | Medium     | Phase 3     |
+---
 
-The priority is based on usefulness, feasibility, and the value each feature adds to TAGUIMA.
+## Project Structure
 
-# **5. My proposed unique TAGUIMA experience**
+```text
+taguima/
+├── app/
+│   ├── api/
+│   │   └── plan-trip/
+│   │       └── route.ts
+│   ├── emergency/
+│   │   └── page.tsx
+│   ├── plan/
+│   │   └── page.tsx
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── robots.ts
+│   └── sitemap.ts
+│
+├── components/
+│   ├── landing/
+│   │   ├── ai-trip-planner.tsx
+│   │   ├── basilan-map.tsx
+│   │   ├── hero-section.tsx
+│   │   ├── hero-traveler.tsx
+│   │   ├── home-sections.tsx
+│   │   ├── landing-context.tsx
+│   │   ├── motion-primitives.tsx
+│   │   ├── site-header.tsx
+│   │   └── splash-loader.tsx
+│   │
+│   └── ui/
+│
+├── lib/
+│   └── basilan-data.ts
+│
+├── public/
+│   ├── hero/
+│   ├── photos/
+│   └── logos.png
+│
+├── .env.local
+├── package.json
+├── tsconfig.json
+└── README.md
+```
 
-Here is how I would combine the features into one visitor journey.
+*The structure above is based on the described application. Update it whenever the actual project structure changes.*
 
-# **Discover Basilan, your way.**
+---
 
-A sample end-to-end visitor experience.
+## Travel Information and Data Accuracy
 
-1. **Discover**
+TAGUIMA presents geographical information, transportation references, accommodation information, and emergency contacts to assist visitors.
 
-   A visitor enters TAGUIMA and explores Basilan's destinations, attractions, and experiences.
-2. **Plan**
+Travel fares, schedules, accommodation rates, routes, and contact details may change. Information should be checked against official sources, local operators, and relevant authorities before being presented as verified or relied upon by travelers.
 
-   They create a personalized itinerary through My Basilan Journey.
-3. **Explore**
+Cultural stories and representations should also be reviewed with knowledgeable local community members.
 
-   They use the interactive map to understand where destinations are located.
-4. **Experience**
+---
 
-   They visit participating cultural locations and scan Kisah QR codes.
-5. **Learn**
+## Deployment
 
-   They discover stories, traditions, photographs, and audio from local communities.
-6. **Collect**
+TAGUIMA is deployed through Vercel.
 
-   They earn optional digital cultural passport stamps.
-7. **Share**
+**Live Website:**
 
-   They share their itinerary and travel experiences with others.
+[https://taguima.vercel.app](https://taguima.vercel.app)
 
-# **6. What TAGUIMA should look like architecturally**
+---
 
-I recommend dividing the system into four major modules.
+<div align="center">
 
-# **TAGUIMA**
+### TAGUIMA
 
-BASILAN TOURISM AND CULTURAL DISCOVERY PLATFORM
+**Discover Basilan. Experience its stories.**
 
-**01. Travel and Discovery**
+Place · People · Heritage
 
-- Plan a Trip
-- Destinations
-- Interactive Map
-- Experiences
-- Local Directory
-- Travel Guide
+Made with care for Basilan, Philippines.
 
-**02. Culture and Heritage**
-
-- Kisah Stories
-- QR Experiences
-- Cultural Trails
-- Cultural Passport
-- Community Voices
-
-**03. Visitor Services**
-
-- User Accounts
-- Saved Destinations
-- Saved Itineraries
-- Travel Advisories
-- Offline Kisah
-- Sharing
-
-**04. Administration**
-
-- Dashboard
-- Destination CMS
-- Kisah CMS
-- QR Management
-- Local Business Management
-- User Management
-- Analytics
-
-# **7. Technical recommendations for your Next.js + Convex stack**
-
-These are the technologies I would use without unnecessarily complicating your architecture.
-
-| Technology                  | Responsibility                                            |
-| --------------------------- | --------------------------------------------------------- |
-| Next.js App Router          | Public website and application pages                      |
-| Tailwind CSS                | Responsive design system                                  |
-| shadcn/ui                   | Reusable interface components                             |
-| Lucide React                | Icons                                                     |
-| Sonner                      | Toast notifications                                       |
-| Convex                      | Database, queries, mutations, and real-time functionality |
-| Convex Auth                 | Authentication                                            |
-| OpenStreetMap               | Map data and display                                      |
-| Routing provider            | Route calculation and travel estimates                    |
-| Next.js Image               | Image optimization                                        |
-| Browser storage / IndexedDB | Offline Kisah content                                     |
-| QR code library             | QR generation and scanning                                |
-
-For maps, remember that OpenStreetMap data, map tile services, and routing services are separate things. We should choose appropriate providers and respect their usage policies.
-
-# **8. Final recommendation: What should make TAGUIMA special?**
-
-If I were leading this product, I would focus on five defining capabilities:
-
-# **The TAGUIMA Five**
-
-# **01**
-
-**My Basilan Journey**
-
-Personalized trip planning.
-
-# **02**
-
-**Basilan Explorer**
-
-Interactive map and destination discovery.
-
-# **03**
-
-**Kisah**
-
-QR-powered cultural storytelling.
-
-# **04**
-
-**Cultural Trails**
-
-Curated journeys through local heritage and experiences.
-
-# **05**
-
-**Basilan Travel Companion**
-
-Practical travel information and visitor assistance.
-
-My most important advice is this: **Don't make TAGUIMA another website that simply lists tourist attractions. Make it a platform that helps people experience Basilan before, during, and after their journey.**
-
-That is the direction I would defend as our product identity.
-
-## **Research references**
-
-These sources informed the comparison and recommendations:
-
-1. Luna-Nevarez and Hyman, *Common Practices in Destination Website Design*, Journal of Destination Marketing & Management. [Read research](https://www.sciencedirect.com/science/article/pii/S2212571X12000108?utm_source=chatgpt.com)
-2. [Baguio VISITA official portal](https://visita.baguio.gov.ph/?utm_source=chatgpt.com).
-3. [Baguio VISITA itinerary planner](https://visita.baguio.gov.ph/itinerary?utm_source=chatgpt.com).
-4. International Telecommunication Union, [Smart Tourism in Action](https://www.itu.int/epublications/ar/publication/smart-tourism-in-action-how-cities-are-managing-destinations-with-data?utm_source=chatgpt.com).
-5. [Digital Business Models in Cultural Tourism](https://doi.org/10.1108/ijebr-01-2021-0070?utm_source=chatgpt.com).
+</div>
