@@ -315,7 +315,7 @@ export const CULINARY_ITEMS: CulinaryItem[] = [
     description:
       "Warm, fragrant, and wrapped to travel—Basilan's beloved everyday staple pairs savory flaked tuna or chicken with turmeric-kissed rice.",
     pairing: "Best enjoyed at dawn with hot native coffee before boarding a bangka.",
-    image: "/photos/basilan-pastil.jpg",
+    image: "/photos/patir.jpg",
   },
   {
     id: "harbor-seafood",
