@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://taguima.ph/sitemap.xml",
+    sitemap: "https://taguima-app.vercel.app/sitemap.xml",
   };
 }

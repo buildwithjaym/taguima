@@ -26,7 +26,7 @@ const footerGroups = [
     links: [
       { label: "About TAGUIMA", href: "#about" },
       { label: "Plan Your Visit", href: "#visit" },
-      { label: "Contact", href: "mailto:info@taguima.ph" },
+      { label: "Contact", href: "mailto:jaymmaruji@gmail.com" },
     ],
   },
 ];
@@ -113,7 +113,7 @@ export function SiteFooter() {
               </a>
 
               <a
-                href="mailto:info@taguima.ph"
+                href="mailto:jaymmaruji@gmail.com"
                 aria-label="Email TAGUIMA"
                 className="flex size-10 items-center justify-center rounded-lg bg-brand-blue-soft text-brand-blue transition-colors duration-200 hover:bg-brand-blue hover:text-white"
               >

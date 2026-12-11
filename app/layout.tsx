@@ -16,7 +16,7 @@ const bodyFont = DM_Sans({
   display: "swap",
 });
 
-const siteUrl = "https://taguima.ph";
+const siteUrl = "https://taguima-app.vercel.app";
 
 export const viewport: Viewport = {
   themeColor: "#0A56D4",

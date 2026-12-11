@@ -13,7 +13,7 @@ const jsonLd = {
   name: "TAGUIMA — Discover Basilan",
   description:
     "Curated travel and cultural heritage guide to Basilan, Philippines featuring interactive OpenStreetMap routes, Malamawi White Beach, Yakan Tennun weaving, and local culinary traditions.",
-  url: "https://taguima.ph",
+  url: "https://taguima-app.vercel.app/",
   touristType: [
     "Cultural Travelers",
     "Island & Beach Explorers",

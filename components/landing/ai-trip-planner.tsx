@@ -303,7 +303,7 @@ export function AiTripPlanner({
     const origin =
       typeof window !== "undefined"
         ? window.location.origin
-        : "https://taguima.ph";
+        : "https://taguima-app.vercel.app/";
     const localCheck =
       typeof window !== "undefined" &&
       (window.location.hostname === "localhost" ||
